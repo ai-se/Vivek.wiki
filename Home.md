@@ -34,7 +34,8 @@ Options used:
 
 Interpolate formula: 
 
->       fmin +(fmax-fmin)*random.random() where fmin=0,fmax=1
+>       probEx = fmin +(fmax-fmin)*random.random()
+        new = trim(min(x,y)+probEx*abs(x-y))
 
 Extrapolate formula: 
 
