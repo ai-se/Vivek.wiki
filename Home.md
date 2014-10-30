@@ -28,7 +28,7 @@
 Options used: 
 
 *    Number of retries = 40
-*    Number of repeat = 20
+*    Number of repeat = 32
 *    Threshold =3 
 *    Maximum # points created by extrapolation/interpolation = 20
 
