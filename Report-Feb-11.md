@@ -160,7 +160,7 @@ f: 0.8
 
 cf: 0.9
 
-# of generation: 100
+No. of generation: 100
 
 Early termination criteria: The frontier doesn't change , patience = 5
 
