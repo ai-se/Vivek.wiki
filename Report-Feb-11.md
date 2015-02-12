@@ -152,7 +152,7 @@ Tuning Works!
 | velocity | *     | *     | *    | *     | *  | *     |
 | xerces   | *     | *     | *    | *     | *  | X     |
 
-(DE paramerters)[http://www1.icsi.berkeley.edu/~storn/code.html]:
+[DE paramerters](http://www1.icsi.berkeley.edu/~storn/code.html):
 --------------
 Frontier Size: 10 * # of decisions
 
