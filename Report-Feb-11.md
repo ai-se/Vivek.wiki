@@ -136,3 +136,17 @@ RFPOI		|	1499	|	286		|	0.19	|	0
 RFVelocity	|	849	    |	307		|	0.36	|	1
 RFXerces	|	2349	|	322		|	0.13	|	0
 ```
+
+Tuning Works!
+
+| DataSet  | Where | Where | CART | CART  | RF | RF    |
+|----------|-------|-------|------|-------|----|-------|
+|          | DE    | Seive | DE   | Seive | DE | Seive |
+| ANT      | *     | *     | *    | *     | *  | *     |
+| camel    | *     | *     | *    | X     | X  | X     |
+| Ivy      | *     | X     | *    | *     | X  | *     |
+| log4j    | *     | *     | X    | *     | *  | X     |
+| lucene   | *     | *     | *    | X     | *  | *     |
+| poi      | *     | *     | *    |       | *  | X     |
+| velocity | *     | *     | *    | *     | *  | *     |
+| xerces   | *     | *     | *    | *     | *  | X     |
