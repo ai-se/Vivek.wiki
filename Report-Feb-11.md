@@ -109,7 +109,7 @@ Xerces:
 
 Comparison of # of evaluation:
 ```
-Model			DE		Seive		        Seive/DE	Winner (1-Seive)
+Model			DE		Seive		   Seive/DE	  Winner (1-Seive)
 _________________________________________________________________________________________
 WANT		|	7109	|	243		|	0.03	|	1
 WCamel		|	5939	|	191		|	0.03	|	0
