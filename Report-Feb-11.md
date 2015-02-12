@@ -138,6 +138,7 @@ RFXerces	|	2349	|	322		|	0.13	|	0
 ```
 
 Tuning Works!
+-------------
 
 | DataSet  | Where | Where | CART | CART  | RF | RF    |
 |----------|-------|-------|------|-------|----|-------|
@@ -150,3 +151,17 @@ Tuning Works!
 | poi      | *     | *     | *    |       | *  | X     |
 | velocity | *     | *     | *    | *     | *  | *     |
 | xerces   | *     | *     | *    | *     | *  | X     |
+
+DE paramerters:
+--------------
+Frontier Size: 10 * # of decisions
+
+f: 0.8
+
+cf: 0.9
+
+# of generation: 100
+
+Early termination criteria: The frontier doesn't change , patience = 5
+
+[Code and results](https://github.com/ai-se/Vivek/tree/master/backup/Feb122015)
