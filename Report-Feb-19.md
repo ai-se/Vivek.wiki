@@ -16,4 +16,5 @@
 
 
 * Things I want to look for into:
-  * Know what is the 
+  * Know what is the programmer is doing in the file, by using library names and apis used - This would also talk about programmer expertise with a different techniques
+  * This technique assumes that the code is only written by one author which is not the case in a lot of companies. How can we deal with it?
