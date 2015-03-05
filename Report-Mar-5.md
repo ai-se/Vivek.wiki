@@ -79,3 +79,20 @@ Golinski    ,DE          ,   4000.00,   2697.94,    698.60,      0.62,      0.01
            3 ,          GALE ,          3952.35  ,      80.36      (                    |    -----  * ----- ),3832.65, 3921.75, 3952.35, 3993.70, 4092.65
 
 ```
+
+Charts:
+=======
+Viennet2:
+--------
+
+![Viennet2](https://raw.githubusercontent.com/vivekaxl/jmoo/master/charts/03-05-2015/figure01_Viennet2_.png)
+
+Tanaka:
+-------
+![](https://raw.githubusercontent.com/vivekaxl/jmoo/master/charts/03-05-2015/figure02_Tanaka_.png)
+Schaffer:
+--------
+![](https://raw.githubusercontent.com/vivekaxl/jmoo/master/charts/03-05-2015/figure03_Schaffer_.png)
+Golinski:
+-------
+![](https://raw.githubusercontent.com/vivekaxl/jmoo/master/charts/03-05-2015/figure04_Golinski_.png)
