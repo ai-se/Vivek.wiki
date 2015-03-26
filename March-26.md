@@ -6,7 +6,7 @@ Work Done
 3. Trying to solve for related hypothesis before solving the main (PDPFPREC). -> This would basically help us to prove we can't achieve a certain objective.
 
 
-TOOD
+TODO
 ----
 1. Finish the vector search space problem.
 2. LexisNexis project
