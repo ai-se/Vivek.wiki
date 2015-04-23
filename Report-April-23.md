@@ -14,3 +14,15 @@ NSGA3 debugging still in progress. The IGD values that I get is orders of magnit
 | DTLZ2_15          | 2.114x10^-2 | 0.857            |                   |             |                  |
 | DTLZ3_3           | 6.665x10^-3 | 1.8              |                   |             |                  |
 | DTLZ3_5           | 1.196x10^-2 | 0.55             |                   |             |                  |
+
+
+```
+def IGD(approximation_points, original_points):
+    summ = 0
+    for o in original_points:
+        min_distance = 1e32
+        for a in approximation_points:
+            min_distance = min(min_distance, euclidean_distance(o, a))
+        summ += min_distance
+    return summ/len(original_points)
+```
