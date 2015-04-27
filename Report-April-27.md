@@ -1,7 +1,9 @@
 Bugs:
 1. Bug in how I was measuring IGD. I was measuring normalized value of the objectives, when I had to use the raw scores
+
 2. Found a bug in Dr. Chiang's code (which he acknowledged)
-3. Bugs in DTLZX implementation of jmoo code
+
+3. Bugs in DTLZX implementation of JMOO code (Joe acknowledged)
 
 Note: I am still not sure about the layered reference point scheme of the NSGA3
 
