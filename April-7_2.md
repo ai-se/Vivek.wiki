@@ -43,7 +43,7 @@ DTLZ2( 14 decision + 5 objectives)
 
 DTLZ3( 14 decision + 5 objectives)
 ---------------------------------
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/April7Results/figure18_DTLZ3_14_5_IGD.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/April7Results/figure18_DTLZ3_14_5_.png)
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/April7Results/figure18_DTLZ3_14_5_IGD.png)
 
 DTLZ4( 14 decision + 5 objectives)
