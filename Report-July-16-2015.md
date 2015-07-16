@@ -33,3 +33,16 @@ Picture:
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/CPM_SQL_100.png)
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/CPM_X264.png)
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/cpm_apache_training_reduction.png)
+
+
+Part II:
+This is the part where we compare the performance of GALE, NSGA-II and DE with a subset of the dataset (from EastWest). 
+
+Pictures:
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_APACHE_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_X264.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_SQL_4553.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_SQL_100.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_LLVM.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_BDBJ.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_BDBC.png)
