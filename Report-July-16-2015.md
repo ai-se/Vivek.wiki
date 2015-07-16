@@ -38,11 +38,15 @@ Picture:
 Part II:
 This is the part where we compare the performance of GALE, NSGA-II and DE with a subset of the dataset (from EastWest). 
 
+Summary: GALE does as good as NSGAII and DE but, the variability of the results is very high. I think since the number of evaluations is so low, we can actually have an history of solution and have a new stopping criteria.
+
+- *Action Item*: Check if the stopping criteria works
+
 Pictures:
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_APACHE_.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_X264_.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_SQL_4553_.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_SQL_100_.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_LLVM_.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_BDBJ_.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_BDBC_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure02_cpm_X264_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure03_CPM_SQL_4553_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure04_CPM_SQL_100_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure05_CPM_LLVM_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure06_CPM_BDBJ_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure07_CPM_BDBC_.png)
