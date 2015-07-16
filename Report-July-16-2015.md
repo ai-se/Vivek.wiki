@@ -50,3 +50,6 @@ Pictures:
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure05_CPM_LLVM_.png)
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure06_CPM_BDBJ_.png)
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure07_CPM_BDBC_.png)
+
+PartIII: Let DE and NSGAII use the full data and GALE uses less data. Less data and less number of evaluations (what else can an engineer desire?)
+
