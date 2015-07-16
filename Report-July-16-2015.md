@@ -51,7 +51,7 @@ Pictures:
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure06_CPM_BDBJ_.png)
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure07_CPM_BDBC_.png)
 
-PartIII: Let DE and NSGAII use the full data and GALE uses less data. Less data and less number of evaluations (what else can an engineer desire?)
+PartIII: Let DE and NSGAII use the full data and GALE uses less(compressed) data. Less data and less number of evaluations (what else can an engineer desire?)
 
 Summary: The performance of none of the algorithms change, which means that the data compression really works.
 
