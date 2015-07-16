@@ -40,9 +40,9 @@ This is the part where we compare the performance of GALE, NSGA-II and DE with a
 
 Pictures:
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_APACHE_.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_X264.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_SQL_4553.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_SQL_100.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_LLVM.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_BDBJ.png)
-![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_BDBC.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_X264_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_SQL_4553_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_SQL_100_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_LLVM_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_BDBJ_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/SameData/figure01_CPM_BDBC_.png)
