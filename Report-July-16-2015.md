@@ -53,3 +53,14 @@ Pictures:
 
 PartIII: Let DE and NSGAII use the full data and GALE uses less data. Less data and less number of evaluations (what else can an engineer desire?)
 
+Summary: The performance of none of the algorithms change, which means that the data compression really works.
+
+Datasets where there are some visible changes (wrt to same data) are Apache, SQL-4553, BDBJ.
+
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/DiffData/figure01_CPM_APACHE_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/DiffData/figure02_cpm_X264_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/DiffData/figure03_CPM_SQL_4553_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/DiffData/figure04_CPM_SQL_100_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/DiffData/figure05_CPM_LLVM_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/DiffData/figure06_CPM_BDBJ_.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/DiffData/figure07_CPM_BDBC_.png)
