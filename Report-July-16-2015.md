@@ -22,8 +22,14 @@ Data sets explored are:
 5. x264
 
 Summary: East west does way better than exemplar but worse that the baseline, where all the data points are used.
-One thing that is interested is CPM SQL where the east west is better than the default. 
--*Question*: Is this a case of over fitting?
+Some of the graphs are really CPM SQL, CPM_BDBC, CPM_BDBJ  where the east west is better than the default. 
+- *Question*: Is this a case of over fitting?
 
 Picture:
 
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/CPM_BDBC.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/CPM_BDBJ.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/CPM_LLVM.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/CPM_SQL_100.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/CPM_X264.png)
+![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July16/cpm_apache_training_reduction.png)
