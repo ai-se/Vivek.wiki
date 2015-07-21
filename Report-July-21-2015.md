@@ -14,6 +14,8 @@ Summary Result: east-west WHERE performs very close to the baseline (sometimes b
 # Performance Prediction
 Once we found that east-west WHERE was seen to be effective we decided to use it to train CART(from scikit) and use various EAs to find the best configuration among the configurations using the datasets from [this](https://terapromise.csc.ncsu.edu:8443/!/#repo/view/head/performance-prediction/CPM).
 
+Summary: The experiments shows GALE can find the optimal configuration faster than the learners like NSGA-II and DE.
+
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July21/Searcher/figure01_CPM_APACHE_.png)
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July21/Searcher/figure02_cpm_X264_.png)
 ![](https://raw.githubusercontent.com/ai-se/Vivek/master/Results/July21/Searcher/figure03_CPM_SQL_.png)
